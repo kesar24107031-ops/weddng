@@ -44,10 +44,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en">
-      <body
-        className={`${cinzel.variable} ${cormorant.variable} ${jakarta.variable} ${deva.variable} font-sans antialiased`}
-      >
+    <html
+      lang="en"
+      className={`${cinzel.variable} ${cormorant.variable} ${jakarta.variable} ${deva.variable}`}
+    >
+      <body className="antialiased">
         {children}
       </body>
     </html>
